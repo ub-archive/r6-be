@@ -15,7 +15,13 @@
 
 | platform | release | date | archive |
 | :--- | :--- | :---: | :--- |
-| **win64** | — | — | [releases](https://github.com/ub-archive/r6-be/releases) |
+| **win64** | [win64 2026-08-05 (1785901433)](https://github.com/ub-archive/r6-be/releases/tag/win64-2026-08-05-1785901433) | aug 5, 2026 | [releases](https://github.com/ub-archive/r6-be/releases) |
+
+### august 2026
+
+| platform | release | date |
+| :--- | :--- | :---: |
+| **win64** | [win64 2026-08-05 (1785901433)](https://github.com/ub-archive/r6-be/releases/tag/win64-2026-08-05-1785901433) | aug 5, 2026 |
 
 > [!NOTE]
 > <details>
